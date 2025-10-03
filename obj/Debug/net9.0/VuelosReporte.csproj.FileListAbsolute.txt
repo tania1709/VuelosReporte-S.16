@@ -1,0 +1,14 @@
+C:\Users\Usuario\VuelosReporte\bin\Debug\net9.0\VuelosReporte.exe
+C:\Users\Usuario\VuelosReporte\bin\Debug\net9.0\VuelosReporte.deps.json
+C:\Users\Usuario\VuelosReporte\bin\Debug\net9.0\VuelosReporte.runtimeconfig.json
+C:\Users\Usuario\VuelosReporte\bin\Debug\net9.0\VuelosReporte.dll
+C:\Users\Usuario\VuelosReporte\bin\Debug\net9.0\VuelosReporte.pdb
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\VuelosReporte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\VuelosReporte.AssemblyInfoInputs.cache
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\VuelosReporte.AssemblyInfo.cs
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\VuelosReporte.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\VuelosReporte.dll
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\refint\VuelosReporte.dll
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\VuelosReporte.pdb
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\VuelosReporte.genruntimeconfig.cache
+C:\Users\Usuario\VuelosReporte\obj\Debug\net9.0\ref\VuelosReporte.dll

@@ -1,0 +1,31 @@
+﻿=== Reporte del Grafo de Vuelos ===
+Fecha: 2/10/2025 20:52:43
+Aeropuertos (|V|): 5
+Vuelos (|E|): 10
+
+Aeropuertos:
+- CUE
+- GYE
+- MEC
+- SCY
+- UIO
+
+Vuelos:
+Origen,Destino,Precio,Aerolinea,Salida,Llegada
+CUE,GYE,30,00,Latam,08:10,08:55
+CUE,SCY,150,00,Latam,09:00,10:50
+GYE,SCY,120,00,TAME,09:40,11:10
+GYE,UIO,50,00,Avianca,18:00,18:50
+MEC,GYE,35,00,Latam,10:40,11:25
+MEC,SCY,140,00,Avianca,12:00,13:40
+UIO,CUE,70,00,Latam,06:30,07:25
+UIO,GYE,55,00,Avianca,07:00,07:50
+UIO,MEC,60,00,Latam,09:15,10:05
+UIO,SCY,230,00,AeroGal,06:00,08:00
+
+Lista de adyacencia:
+CUE -> [GYE($30,00), SCY($150,00)]
+GYE -> [SCY($120,00), UIO($50,00)]
+MEC -> [GYE($35,00), SCY($140,00)]
+SCY -> []
+UIO -> [GYE($55,00), CUE($70,00), SCY($230,00), MEC($60,00)]
